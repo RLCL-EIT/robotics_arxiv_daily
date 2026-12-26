@@ -7,14 +7,14 @@ title: My arXiv Daily
 
 Daily arXiv papers for dexterous manipulation, robot learning, and embodied AI.
 
-Updated on **2026-12-25**.
+Updated on **2026-12-26**.
 
 ## Topics
 
-- [Dexterous Hand](#dexterous-hand) (464)
-- [Manipulation](#manipulation) (1672)
-- [Reinforcement Learning](#reinforcement-learning) (2015)
-- [Imitation Learning](#imitation-learning) (662)
+- [Dexterous Hand](#dexterous-hand) (461)
+- [Manipulation](#manipulation) (1666)
+- [Reinforcement Learning](#reinforcement-learning) (2001)
+- [Imitation Learning](#imitation-learning) (658)
 - [Tactile / Visuo-Tactile](#tactile--visuo-tactile) (335)
 - [Embodied Foundation Models](#embodied-foundation-models) (3109)
 
@@ -487,9 +487,6 @@ Corresponding author is approximated as the last author from arXiv metadata unle
 |**2026-09-28**|**GIFT: Glove-Inferred Force Transfer: Force-Aware Human-to-Robot Skill Transfer from a Wearable Sensing Glove to a Robot Hand Without Tactile Sensors**|Tzah Sarusi||[abs](https://arxiv.org/abs/2609.14173) / [pdf](https://arxiv.org/pdf/2609.14173)||
 |**2026-09-27**|**DexTaG: Tactile-as-Guidance in Reinforcement Learning for Dexterous Manipulation**|Chuang Gan|reinforcement learning, dexterous manipulation, trajectory optimization|[abs](https://arxiv.org/abs/2609.33882) / [pdf](https://arxiv.org/pdf/2609.33882)||
 |**2026-09-27**|**Evolving Dexterous Robots from Scratch**|Sam Kriegman|dexterous manipulation, reinforcement learning|[abs](https://arxiv.org/abs/2609.33101) / [pdf](https://arxiv.org/pdf/2609.33101)||
-|**2026-09-26**|**De-biasing Skeleton-based Action Recognition with Convex Hull Adaptive Shift**|Beichen Ding|dataset|[abs](https://arxiv.org/abs/2609.32454) / [pdf](https://arxiv.org/pdf/2609.32454)||
-|**2026-09-26**|**Relative Contact Velocity-Controlled Hand-Object Mechanism for Dexterous Tool Manipulation**|Nancy S. Pollard|motion planning|[abs](https://arxiv.org/abs/2609.25619) / [pdf](https://arxiv.org/pdf/2609.25619)||
-|**2026-09-26**|**RoboTok: A Scalable Data Engine for Internet Demonstration Video Retrieval and Dexterous Manipulation Learning**|Kaiyu Hang|dexterous manipulation|[abs](https://arxiv.org/abs/2609.03199) / [pdf](https://arxiv.org/pdf/2609.03199)||
 
 ## Manipulation
 
@@ -2161,12 +2158,6 @@ Corresponding author is approximated as the last author from arXiv metadata unle
 |**2026-09-27**|**DeltaWAM: Change-Centric Visual Foresight via Delta Tokens for an Efficient World-Action Model**|Yuzhang Shang|world model|[abs](https://arxiv.org/abs/2609.33177) / [pdf](https://arxiv.org/pdf/2609.33177)||
 |**2026-09-27**|**Multi-Modal Non-Prehensile Estimation of Physical Parameters via Press-and-Pull Tipping**|Cagdas D. Onal|grasping|[abs](https://arxiv.org/abs/2609.33138) / [pdf](https://arxiv.org/pdf/2609.33138)||
 |**2026-09-27**|**VPTwin: Real-Sim-Real Video Prediction for Robotic Manipulation Planning**|Yunbo Wang|world model|[abs](https://arxiv.org/abs/2609.33104) / [pdf](https://arxiv.org/pdf/2609.33104)||
-|**2026-09-26**|**Copper-Policy: Focus on the Representation for Robust Robot Manipulation**|Xintao Yan|robot manipulation, VLA|[abs](https://arxiv.org/abs/2609.32779) / [pdf](https://arxiv.org/pdf/2609.32779)||
-|**2026-09-26**|**CLAP: Closed-Loop Alignment with Pressure for Precise Suction Manipulation**|Shuaicheng Liu|vision-language-action, VLA|[abs](https://arxiv.org/abs/2609.32767) / [pdf](https://arxiv.org/pdf/2609.32767)||
-|**2026-09-26**|**An Empirical Study on What Matters for Viewpoint-Generalizable Policies in Visual Imitation Learning**|David Held|imitation learning, robot manipulation|[abs](https://arxiv.org/abs/2609.32762) / [pdf](https://arxiv.org/pdf/2609.32762)||
-|**2026-09-26**|**Concepts Complement Dense Semantics: Learning Compact Sparse Spaces for Text-Image Retrieval**|SeongKu Kang||[abs](https://arxiv.org/abs/2609.32671) / [pdf](https://arxiv.org/pdf/2609.32671)||
-|**2026-09-26**|**PF-RL: Progress Field Reinforcement Learning via Goal-Conditioned Value Geometry for Vision-Language-Action Models**|Changqing Zou|reinforcement learning, vision-language-action, VLA, bimanual manipulation|[abs](https://arxiv.org/abs/2609.32634) / [pdf](https://arxiv.org/pdf/2609.32634)||
-|**2026-09-26**|**Federated Subspace Guided Vision-Language-Action Policy Distillation for Non-IID Multi-Robot Manipulation**|Peyman Moghadam|robot manipulation, vision-language-action, behavior cloning|[abs](https://arxiv.org/abs/2609.32239) / [pdf](https://arxiv.org/pdf/2609.32239)||
 
 ## Reinforcement Learning
 
@@ -4173,20 +4164,6 @@ Corresponding author is approximated as the last author from arXiv metadata unle
 |**2026-09-27**|**Train Together or Merge Later? Unifying VLA Experts via a Shared Action Interface**|Yadan Luo|VLA, vision-language-action, reinforcement learning|[abs](https://arxiv.org/abs/2609.33125) / [pdf](https://arxiv.org/pdf/2609.33125)||
 |**2026-09-27**|**Evolving Dexterous Robots from Scratch**|Sam Kriegman|dexterous manipulation, reinforcement learning|[abs](https://arxiv.org/abs/2609.33101) / [pdf](https://arxiv.org/pdf/2609.33101)||
 |**2026-09-27**|**SwingRL: Adaptive Observation Reinforcement Learning with World-Model Prediction for Cable-Suspended Hoisting Control**|Brian Sheil|world model, reinforcement learning|[abs](https://arxiv.org/abs/2609.33053) / [pdf](https://arxiv.org/pdf/2609.33053)||
-|**2026-09-26**|**Self-Confirming Superposition Traps in Reinforcement Learning**|José Miguel Hernández-Lobato|reinforcement learning, world model|[abs](https://arxiv.org/abs/2609.32966) / [pdf](https://arxiv.org/pdf/2609.32966)||
-|**2026-09-26**|**Communication-Aware Heterogeneous Graph Learning for Decentralized Multi-Human Multi-Robot Task Allocation**|Byung-Cheol Min|reinforcement learning, benchmark|[abs](https://arxiv.org/abs/2609.32935) / [pdf](https://arxiv.org/pdf/2609.32935)||
-|**2026-09-26**|**Allspark: Weak to Strong Transfer via Alternating Chain of Thought**|Qiang Liu|reinforcement learning|[abs](https://arxiv.org/abs/2609.32913) / [pdf](https://arxiv.org/pdf/2609.32913)||
-|**2026-09-26**|**Distributionally Robust Average-Reward Reinforcement Learning: Finite-Sample Guarantees under Weak Communication**|Nian Si|reinforcement learning|[abs](https://arxiv.org/abs/2609.32727) / [pdf](https://arxiv.org/pdf/2609.32727)||
-|**2026-09-26**|**Timestep Weighting: A Hidden Key to Effective ELBO-Based Flow-Matching RL**|Alex Lamb|reinforcement learning|[abs](https://arxiv.org/abs/2609.32665) / [pdf](https://arxiv.org/pdf/2609.32665)||
-|**2026-09-26**|**PF-RL: Progress Field Reinforcement Learning via Goal-Conditioned Value Geometry for Vision-Language-Action Models**|Changqing Zou|reinforcement learning, vision-language-action, VLA, bimanual manipulation|[abs](https://arxiv.org/abs/2609.32634) / [pdf](https://arxiv.org/pdf/2609.32634)||
-|**2026-09-26**|**Groupwise Agentic Grading and Advantage Redistribution for Code Agent RL**|Fuli Luo|reinforcement learning|[abs](https://arxiv.org/abs/2609.32577) / [pdf](https://arxiv.org/pdf/2609.32577)||
-|**2026-09-26**|**Rethinking Training-Inference Mismatch in LLM Reinforcement Learning: Where It Arises and How to Correct It**|Taylor W. Killian|reinforcement learning, benchmark|[abs](https://arxiv.org/abs/2609.32444) / [pdf](https://arxiv.org/pdf/2609.32444)||
-|**2026-09-26**|**Beyond Scripted Search: Sample-Efficient Reward Discovery via Agentic Black-box Optimization**|Ruihang Wang|reinforcement learning|[abs](https://arxiv.org/abs/2609.32394) / [pdf](https://arxiv.org/pdf/2609.32394)||
-|**2026-09-26**|**All On-Board: Fully On-Chip Neuromorphic Q-Learning with Embedded CartPole Simulation**|Andrew T. Sornborger|reinforcement learning|[abs](https://arxiv.org/abs/2609.32317) / [pdf](https://arxiv.org/pdf/2609.32317)||
-|**2026-09-26**|**Train4Merge: A Controlled Single-Teacher Study of RL vs. SFT Teachers for OPD-Based Model Merging**|Ninghao Liu|reinforcement learning|[abs](https://arxiv.org/abs/2609.32303) / [pdf](https://arxiv.org/pdf/2609.32303)||
-|**2026-09-26**|**RoboFFT: Finetuning generative robot policy via online reinforcement learning with forward process**|Yaodong Yang|reinforcement learning, policy learning, imitation learning, benchmark|[abs](https://arxiv.org/abs/2609.32236) / [pdf](https://arxiv.org/pdf/2609.32236)||
-|**2026-09-26**|**Witness: Discovery, Deciphering, and Epiphany in Interactive Puzzle Environments**|Nicolai Ouporov|benchmark, reinforcement learning|[abs](https://arxiv.org/abs/2609.32208) / [pdf](https://arxiv.org/pdf/2609.32208)||
-|**2026-09-26**|**Uncertainty-Aware Selection of Online Algorithms with Simulator Ensembles**|Kelly W. Zhang|reinforcement learning, sim-to-real|[abs](https://arxiv.org/abs/2609.32170) / [pdf](https://arxiv.org/pdf/2609.32170)||
 
 ## Imitation Learning
 
@@ -4850,10 +4827,6 @@ Corresponding author is approximated as the last author from arXiv metadata unle
 |**2026-09-27**|**Beyond Conservatism: Recoverability-Conditioned Exploration for Model-Based Imitation Learning**|Shenghua Wan|imitation learning, world model, policy learning|[abs](https://arxiv.org/abs/2609.33336) / [pdf](https://arxiv.org/pdf/2609.33336)||
 |**2026-09-27**|**DeltaWAM: Change-Centric Visual Foresight via Delta Tokens for an Efficient World-Action Model**|Yuzhang Shang|world model|[abs](https://arxiv.org/abs/2609.33177) / [pdf](https://arxiv.org/pdf/2609.33177)||
 |**2026-09-27**|**Is Online Interaction Necessary for Recovery? A Minimalist Approach to Robust Planning via Perturbation**|Donghwan Lee|behavior cloning|[abs](https://arxiv.org/abs/2609.33049) / [pdf](https://arxiv.org/pdf/2609.33049)||
-|**2026-09-26**|**CAPEX: Efficiently Distilling Foundation Model Behavior into Deployable Robot Policies through Experience-Adaptive Reasoning**|Zsolt Kira|foundation model, diffusion policy|[abs](https://arxiv.org/abs/2609.33007) / [pdf](https://arxiv.org/pdf/2609.33007)||
-|**2026-09-26**|**An Empirical Study on What Matters for Viewpoint-Generalizable Policies in Visual Imitation Learning**|David Held|imitation learning, robot manipulation|[abs](https://arxiv.org/abs/2609.32762) / [pdf](https://arxiv.org/pdf/2609.32762)||
-|**2026-09-26**|**Federated Subspace Guided Vision-Language-Action Policy Distillation for Non-IID Multi-Robot Manipulation**|Peyman Moghadam|robot manipulation, vision-language-action, behavior cloning|[abs](https://arxiv.org/abs/2609.32239) / [pdf](https://arxiv.org/pdf/2609.32239)||
-|**2026-09-26**|**RoboFFT: Finetuning generative robot policy via online reinforcement learning with forward process**|Yaodong Yang|reinforcement learning, policy learning, imitation learning, benchmark|[abs](https://arxiv.org/abs/2609.32236) / [pdf](https://arxiv.org/pdf/2609.32236)||
 
 ## Tactile / Visuo-Tactile
 
