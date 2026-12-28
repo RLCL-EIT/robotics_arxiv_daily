@@ -2,16 +2,16 @@
 
 Daily arXiv papers for dexterous manipulation, robot learning, and embodied AI.
 
-Updated on **2026-12-27**.
+Updated on **2026-12-28**.
 
 ## Topics
 
-- [Dexterous Hand](#dexterous-hand) (459)
-- [Manipulation](#manipulation) (1649)
-- [Reinforcement Learning](#reinforcement-learning) (1974)
-- [Imitation Learning](#imitation-learning) (654)
-- [Tactile / Visuo-Tactile](#tactile--visuo-tactile) (332)
-- [Embodied Foundation Models](#embodied-foundation-models) (3076)
+- [Dexterous Hand](#dexterous-hand) (453)
+- [Manipulation](#manipulation) (1616)
+- [Reinforcement Learning](#reinforcement-learning) (1933)
+- [Imitation Learning](#imitation-learning) (646)
+- [Tactile / Visuo-Tactile](#tactile--visuo-tactile) (328)
+- [Embodied Foundation Models](#embodied-foundation-models) (3002)
 
 ## Metadata Note
 
@@ -474,12 +474,6 @@ Corresponding author is approximated as the last author from arXiv metadata unle
 |**2026-09-29**|**Kinematic Nonlinear Spatio-Temporal Trajectory Warping for Contact-Rich Dexterous Manipulation Demonstrations**|Nancy S. Pollard|dexterous manipulation, dexterous hand, dataset|[abs](https://arxiv.org/abs/2609.36676) / [pdf](https://arxiv.org/pdf/2609.36676)||
 |**2026-09-29**|**DynamicHOI: Coupled Dynamics for Physics-aware HOI Reconstruction**|Yu Kong|dataset|[abs](https://arxiv.org/abs/2609.36454) / [pdf](https://arxiv.org/pdf/2609.36454)||
 |**2026-09-29**|**Unified Visual-Tactile-Action Modeling from Human Demonstrations for Dexterous Manipulation**|Siyuan Huang|dexterous manipulation, teleoperation, dataset|[abs](https://arxiv.org/abs/2609.34182) / [pdf](https://arxiv.org/pdf/2609.34182)||
-|**2026-09-28**|**Action Chunking Proximal Policy Optimization with Feedback Correction**|Jonghyun Choi|reinforcement learning, dexterous hand|[abs](https://arxiv.org/abs/2609.36250) / [pdf](https://arxiv.org/pdf/2609.36250)||
-|**2026-09-28**|**Design and Validation of an Antagonistic Tendon-Driven Dexterous Robotic Hand with Bidirectional Operation**|Seokhwan Jeong|grasping|[abs](https://arxiv.org/abs/2609.36241) / [pdf](https://arxiv.org/pdf/2609.36241)||
-|**2026-09-28**|**DexRoam: Learning Mobile Bimanual Dexterous Manipulation from Egocentric Whole-Body Human Demonstrations**|Sirui Han|dexterous manipulation, VLA, policy learning, mobile manipulation|[abs](https://arxiv.org/abs/2609.35761) / [pdf](https://arxiv.org/pdf/2609.35761)|[repo](https://github.com/zhourui9813/DexRoam)|
-|**2026-09-28**|**X-Reset: Scaling Object-Centric Reinforcement Learning via Cross-Embodiment Resets**|Wei Zhan|reinforcement learning, dexterous manipulation, grasping, sim-to-real|[abs](https://arxiv.org/abs/2609.35715) / [pdf](https://arxiv.org/pdf/2609.35715)||
-|**2026-09-28**|**DexWeave: Learning Dexterous Humanoid Loco-Manipulation from Human Demonstrations**|Peidong Liu|humanoid, policy learning, reinforcement learning, dexterous hand|[abs](https://arxiv.org/abs/2609.34724) / [pdf](https://arxiv.org/pdf/2609.34724)||
-|**2026-09-28**|**GIFT: Glove-Inferred Force Transfer: Force-Aware Human-to-Robot Skill Transfer from a Wearable Sensing Glove to a Robot Hand Without Tactile Sensors**|Tzah Sarusi||[abs](https://arxiv.org/abs/2609.14173) / [pdf](https://arxiv.org/pdf/2609.14173)||
 
 ## Manipulation
 
@@ -2101,39 +2095,6 @@ Corresponding author is approximated as the last author from arXiv metadata unle
 |**2026-09-29**|**Staircase Policy: Streaming Inference for World-Action Models with Large Action Chunks**|Teresa Lv|VLA|[abs](https://arxiv.org/abs/2609.36471) / [pdf](https://arxiv.org/pdf/2609.36471)||
 |**2026-09-29**|**DynamicHOI: Coupled Dynamics for Physics-aware HOI Reconstruction**|Yu Kong|dataset|[abs](https://arxiv.org/abs/2609.36454) / [pdf](https://arxiv.org/pdf/2609.36454)||
 |**2026-09-29**|**DRAM: Delta-rule Recurrent Associative Memory for Robot Manipulation Policies**|Peng Jia|robot manipulation|[abs](https://arxiv.org/abs/2609.32453) / [pdf](https://arxiv.org/pdf/2609.32453)||
-|**2026-09-28**|**A Two-Echelon Covering Tour Vehicle Routing Problem with Drones for Post-Disaster Relief**|Aldy Gunawan|benchmark|[abs](https://arxiv.org/abs/2609.38227) / [pdf](https://arxiv.org/pdf/2609.38227)||
-|**2026-09-28**|**Design and Validation of an Antagonistic Tendon-Driven Dexterous Robotic Hand with Bidirectional Operation**|Seokhwan Jeong|grasping|[abs](https://arxiv.org/abs/2609.36241) / [pdf](https://arxiv.org/pdf/2609.36241)||
-|**2026-09-28**|**Test-Time Adaptation of Manipulation Policies Under Actuator Degradation**|Ransalu Senanayake|robot manipulation|[abs](https://arxiv.org/abs/2609.36182) / [pdf](https://arxiv.org/pdf/2609.36182)||
-|**2026-09-28**|**SkillWeaver: Agentic Exploration over Neural Interaction Skills for Scalable Robot Data Generation**|Katerina Fragkiadaki|teleoperation, contact-rich manipulation, benchmark, sim-to-real|[abs](https://arxiv.org/abs/2609.36171) / [pdf](https://arxiv.org/pdf/2609.36171)||
-|**2026-09-28**|**SAKI: Skill Assembly and Kinematic Imitation from Human Videos for Long-Horizon Mobile Manipulation**|Weiming Zhi|mobile manipulation|[abs](https://arxiv.org/abs/2609.36031) / [pdf](https://arxiv.org/pdf/2609.36031)||
-|**2026-09-28**|**DexRoam: Learning Mobile Bimanual Dexterous Manipulation from Egocentric Whole-Body Human Demonstrations**|Sirui Han|dexterous manipulation, VLA, policy learning, mobile manipulation|[abs](https://arxiv.org/abs/2609.35761) / [pdf](https://arxiv.org/pdf/2609.35761)|[repo](https://github.com/zhourui9813/DexRoam)|
-|**2026-09-28**|**X-Reset: Scaling Object-Centric Reinforcement Learning via Cross-Embodiment Resets**|Wei Zhan|reinforcement learning, dexterous manipulation, grasping, sim-to-real|[abs](https://arxiv.org/abs/2609.35715) / [pdf](https://arxiv.org/pdf/2609.35715)||
-|**2026-09-28**|**LQR-ArUco Fusion: Robust Hierarchical Control for Navigation and Asymmetric Manipulation in Two-Wheeled Robots**|Arpita Kumari||[abs](https://arxiv.org/abs/2609.35700) / [pdf](https://arxiv.org/pdf/2609.35700)||
-|**2026-09-28**|**Agent Priors-guided Policy Learning**|Harold Soh|policy learning|[abs](https://arxiv.org/abs/2609.35690) / [pdf](https://arxiv.org/pdf/2609.35690)||
-|**2026-09-28**|**MM-ABC: Towards Generalist Mobile Manipulation via Seeing, Coordinating and Imagining**|Tianxing Chen|mobile manipulation, world model, foundation model, dataset|[abs](https://arxiv.org/abs/2609.35652) / [pdf](https://arxiv.org/pdf/2609.35652)||
-|**2026-09-28**|**Behavioral Foundation Models for Quality Diversity**|Olivier Sigaud|foundation model, reinforcement learning, benchmark, contact-rich manipulation|[abs](https://arxiv.org/abs/2609.35615) / [pdf](https://arxiv.org/pdf/2609.35615)||
-|**2026-09-28**|**Rethinking Causal Action Tokenization with Conditional Annealing in Flow Matching**|Mengdi Xu|VLA, vision-language-action, benchmark|[abs](https://arxiv.org/abs/2609.35469) / [pdf](https://arxiv.org/pdf/2609.35469)||
-|**2026-09-28**|**From Pixel to Poses: Object-centric Tool Manipulation Learning from Human Demonstrations**|Hongyang Li|world model, foundation model|[abs](https://arxiv.org/abs/2609.35375) / [pdf](https://arxiv.org/pdf/2609.35375)||
-|**2026-09-28**|**Rubric-Aware On-Policy Self-Distillation for LLM Personalization**|Yang Zhang|reinforcement learning, benchmark|[abs](https://arxiv.org/abs/2609.35262) / [pdf](https://arxiv.org/pdf/2609.35262)||
-|**2026-09-28**|**Spatial Grafting: Grounding 3D Features for Flow-Matching Robot Policies**|Yingxue Zhang|VLA, benchmark, mobile manipulation, robot manipulation, vision-language-action|[abs](https://arxiv.org/abs/2609.35249) / [pdf](https://arxiv.org/pdf/2609.35249)||
-|**2026-09-28**|**ReCAT: Remember, Count, and Time: Structured Recurrent Memory for Robot Manipulation**|Rudolf Lioutikov|robot manipulation|[abs](https://arxiv.org/abs/2609.35200) / [pdf](https://arxiv.org/pdf/2609.35200)||
-|**2026-09-28**|**Learning to Act under Visual Interruptions with Vision-Language-Action Models**|Chang Xu|VLA, benchmark, vision-language-action, world model|[abs](https://arxiv.org/abs/2609.35003) / [pdf](https://arxiv.org/pdf/2609.35003)||
-|**2026-09-28**|**Graph-Based Simultaneous Path and Foothold Planning for Multi-Limbed Intra-Vehicular Robots in Space Stations**|Kazuya Yoshida|motion planning|[abs](https://arxiv.org/abs/2609.35000) / [pdf](https://arxiv.org/pdf/2609.35000)||
-|**2026-09-28**|**ActionUNet: Improving Robustness of VLA Models with Efficient Multi-scale Fine-tuning**|Fang Wan|VLA, vision-language-action, benchmark|[abs](https://arxiv.org/abs/2609.34982) / [pdf](https://arxiv.org/pdf/2609.34982)||
-|**2026-09-28**|**Where Do Embodied Decisions Come From? Rethinking Latent and Explicit Reasoning**|Kun Zhan|VLA, embodied agent, vision-language-action|[abs](https://arxiv.org/abs/2609.34794) / [pdf](https://arxiv.org/pdf/2609.34794)||
-|**2026-09-28**|**HOI-Retarget: Contact-Centric Retargeting for Human-Object Interaction**|Marco Hutter|humanoid, learning from demonstration, trajectory optimization, dataset|[abs](https://arxiv.org/abs/2609.34674) / [pdf](https://arxiv.org/pdf/2609.34674)||
-|**2026-09-28**|**Aerial GRIPPER: A Gradient-based Real-time Inverse-game Predictor and Planner**|Lei Guo|grasping|[abs](https://arxiv.org/abs/2609.34594) / [pdf](https://arxiv.org/pdf/2609.34594)||
-|**2026-09-28**|**Where Memory Belongs: Ledger, an Object Ledger for Memory-Augmented VLAs**|Heng Yang|VLA, vision-language-action, benchmark|[abs](https://arxiv.org/abs/2609.34554) / [pdf](https://arxiv.org/pdf/2609.34554)||
-|**2026-09-28**|**Gaze Prompts: Temporally Dense Human Attention for Vision-Language-Action Fine-Tuning**|Yilin Mo|vision-language-action, VLA, teleoperation, bimanual manipulation, dataset|[abs](https://arxiv.org/abs/2609.34550) / [pdf](https://arxiv.org/pdf/2609.34550)||
-|**2026-09-28**|**ARS: Agentic Reward System for Robot Learning**|Yi Xu|policy learning, benchmark|[abs](https://arxiv.org/abs/2609.34484) / [pdf](https://arxiv.org/pdf/2609.34484)||
-|**2026-09-28**|**RoboIRGBench: Benchmarking Implicit Referential Grounding in Vision-Language-Action Models**|Bin Zhu|benchmark, VLA, vision-language-action|[abs](https://arxiv.org/abs/2609.34384) / [pdf](https://arxiv.org/pdf/2609.34384)||
-|**2026-09-28**|**Derivative-Free Generalized Multivariable Super-Twisting Control for Constrained Euler-Lagrange Systems**|Jishnu Keshavan||[abs](https://arxiv.org/abs/2609.34379) / [pdf](https://arxiv.org/pdf/2609.34379)||
-|**2026-09-28**|**TLC-DiT: Task-Aligned Local Visual Conditioning for Robust Multitask Robot Manipulation**|Tetsuya Ogata|robot manipulation, VLA|[abs](https://arxiv.org/abs/2609.34297) / [pdf](https://arxiv.org/pdf/2609.34297)||
-|**2026-09-28**|**WAM-OPD: Sharpening World Action Models via On-Policy Distillation**|Zhiwei Xiong||[abs](https://arxiv.org/abs/2609.34250) / [pdf](https://arxiv.org/pdf/2609.34250)||
-|**2026-09-28**|**Immersogeometric fluid-structure interaction modeling of the human mitral valve and transcatheter edge-to-edge repair**|Ming-Chen Hsu||[abs](https://arxiv.org/abs/2609.34209) / [pdf](https://arxiv.org/pdf/2609.34209)||
-|**2026-09-28**|**RAVEL: Asynchronous Rolling Inference for Flow-Based Vision-Language-Action Models**|Linchao Zhu|VLA, vision-language-action, robot manipulation|[abs](https://arxiv.org/abs/2609.34170) / [pdf](https://arxiv.org/pdf/2609.34170)||
-|**2026-09-28**|**A Simple Gripper Interface for Simulator-Agnostic Cloth Manipulation**|Carme Torras|grasping|[abs](https://arxiv.org/abs/2609.29340) / [pdf](https://arxiv.org/pdf/2609.29340)||
-|**2026-09-28**|**GIFT: Glove-Inferred Force Transfer: Force-Aware Human-to-Robot Skill Transfer from a Wearable Sensing Glove to a Robot Hand Without Tactile Sensors**|Tzah Sarusi||[abs](https://arxiv.org/abs/2609.14173) / [pdf](https://arxiv.org/pdf/2609.14173)||
 
 ## Reinforcement Learning
 
@@ -4072,47 +4033,6 @@ Corresponding author is approximated as the last author from arXiv metadata unle
 |**2026-09-29**|**KV-streams for Efficient Compaction in Agentic Reinforcement Learning**|Guillaume Lajoie|reinforcement learning|[abs](https://arxiv.org/abs/2609.35750) / [pdf](https://arxiv.org/pdf/2609.35750)||
 |**2026-09-29**|**F4R: Failure-Driven Recognition, Reconstruction, Refinement, and Redeployment for Continual Robot Self-Improvement**|Jianfei Yang|vision-language-action, sim-to-real, reinforcement learning|[abs](https://arxiv.org/abs/2609.35575) / [pdf](https://arxiv.org/pdf/2609.35575)||
 |**2026-09-29**|**RareDx: Controlled Knowledge Integration and Graph-Grounded Policy Optimization for Rare-Disease Diagnosis**|Tianyu Liu|benchmark|[abs](https://arxiv.org/abs/2609.35549) / [pdf](https://arxiv.org/pdf/2609.35549)||
-|**2026-09-28**|**Finite-Sample Theory for Fitted Q-Iteration When Actions Are Functions**|Xiaoke Zhang|offline reinforcement learning, reinforcement learning|[abs](https://arxiv.org/abs/2609.36390) / [pdf](https://arxiv.org/pdf/2609.36390)||
-|**2026-09-28**|**StructRL: Online Structured Reinforcement Learning for Long-Horizon Vision-Language-Action Tasks**|Jun Huan|reinforcement learning, vision-language-action, VLA|[abs](https://arxiv.org/abs/2609.36352) / [pdf](https://arxiv.org/pdf/2609.36352)||
-|**2026-09-28**|**CheatBench: Measuring Reward Gaming in AI Agents**|Dan Hendrycks|reinforcement learning, benchmark|[abs](https://arxiv.org/abs/2609.36308) / [pdf](https://arxiv.org/pdf/2609.36308)||
-|**2026-09-28**|**Fully Decentralized and Safety-Aware Multi-Agent Reinforcement Learning for Control on Networks**|Shirantha Welikala|reinforcement learning|[abs](https://arxiv.org/abs/2609.36292) / [pdf](https://arxiv.org/pdf/2609.36292)||
-|**2026-09-28**|**Action Chunking Proximal Policy Optimization with Feedback Correction**|Jonghyun Choi|reinforcement learning, dexterous hand|[abs](https://arxiv.org/abs/2609.36250) / [pdf](https://arxiv.org/pdf/2609.36250)||
-|**2026-09-28**|**ChronoSRL: Temporal Geometry for Self-Supervised Reinforcement Learning**|Jan Peters|reinforcement learning, benchmark, sim-to-real|[abs](https://arxiv.org/abs/2609.36238) / [pdf](https://arxiv.org/pdf/2609.36238)||
-|**2026-09-28**|**Fair Policy Optimization in Major-Minor Weakly Coupled Markov Decision Processes**|Erick Delage|reinforcement learning, dataset|[abs](https://arxiv.org/abs/2609.36174) / [pdf](https://arxiv.org/pdf/2609.36174)||
-|**2026-09-28**|**SkillWeaver: Agentic Exploration over Neural Interaction Skills for Scalable Robot Data Generation**|Katerina Fragkiadaki|teleoperation, contact-rich manipulation, benchmark, sim-to-real|[abs](https://arxiv.org/abs/2609.36171) / [pdf](https://arxiv.org/pdf/2609.36171)||
-|**2026-09-28**|**Scouting the Dynamics Gap: Test-Time Policy Adaptation via Action-Outcome Feedback**|David Held|benchmark, sim-to-real|[abs](https://arxiv.org/abs/2609.36107) / [pdf](https://arxiv.org/pdf/2609.36107)||
-|**2026-09-28**|**ABC: Advantage-Based Control Variates for Reinforcement Learning with Verifiable Rewards**|Bernhard Schölkopf|reinforcement learning|[abs](https://arxiv.org/abs/2609.36058) / [pdf](https://arxiv.org/pdf/2609.36058)||
-|**2026-09-28**|**PowerZooJax: A JAX-based Power System Benchmark for Reinforcement Learning**|Dawei Qiu|benchmark, reinforcement learning|[abs](https://arxiv.org/abs/2609.36052) / [pdf](https://arxiv.org/pdf/2609.36052)||
-|**2026-09-28**|**X-Reset: Scaling Object-Centric Reinforcement Learning via Cross-Embodiment Resets**|Wei Zhan|reinforcement learning, dexterous manipulation, grasping, sim-to-real|[abs](https://arxiv.org/abs/2609.35715) / [pdf](https://arxiv.org/pdf/2609.35715)||
-|**2026-09-28**|**Verifier Errors in RLVR: Reward Hacking, Limits of Feedback, and Selective Control**|Guang Lin|reinforcement learning|[abs](https://arxiv.org/abs/2609.35677) / [pdf](https://arxiv.org/pdf/2609.35677)||
-|**2026-09-28**|**Behavioral Foundation Models for Quality Diversity**|Olivier Sigaud|foundation model, reinforcement learning, benchmark, contact-rich manipulation|[abs](https://arxiv.org/abs/2609.35615) / [pdf](https://arxiv.org/pdf/2609.35615)||
-|**2026-09-28**|**Deep Epistemic Value Functions for Optimistic Exploration**|Andreas Krause|reinforcement learning|[abs](https://arxiv.org/abs/2609.35525) / [pdf](https://arxiv.org/pdf/2609.35525)||
-|**2026-09-28**|**An analysis of Mirror-Descent Soft Actor-Critic**|Michal Valko|reinforcement learning|[abs](https://arxiv.org/abs/2609.35466) / [pdf](https://arxiv.org/pdf/2609.35466)||
-|**2026-09-28**|**ReSPO: Reshaped Sequence Policy Optimization for Gradient Starvation in Off-Policy Learning**|Cho-Jui Hsieh|policy learning, reinforcement learning, benchmark|[abs](https://arxiv.org/abs/2609.35433) / [pdf](https://arxiv.org/pdf/2609.35433)||
-|**2026-09-28**|**AI-Based Vulnerability Assessment Capability and Cyber Attack Graph Analysis**|Kimmo K. Kaski|reinforcement learning|[abs](https://arxiv.org/abs/2609.35414) / [pdf](https://arxiv.org/pdf/2609.35414)||
-|**2026-09-28**|**Beyond Teacher Assignment: Domain-Normalized Multi-Teacher On-Policy Distillation**|Chau Yuen|reinforcement learning, benchmark|[abs](https://arxiv.org/abs/2609.35347) / [pdf](https://arxiv.org/pdf/2609.35347)||
-|**2026-09-28**|**PIVOT: Pivot-Aware On Policy Self Distillation for Multi-Turn VLM Agents**|Lei Zhang|reinforcement learning, benchmark|[abs](https://arxiv.org/abs/2609.35303) / [pdf](https://arxiv.org/pdf/2609.35303)||
-|**2026-09-28**|**On-Policy or Off-Policy Learning? A Systematic Study of Distillation Dynamics**|Mihaela van der Schaar|policy learning, reinforcement learning|[abs](https://arxiv.org/abs/2609.35259) / [pdf](https://arxiv.org/pdf/2609.35259)||
-|**2026-09-28**|**Coordinated Lane-Level Variable Speed Limits and Ramp Metering for Successive Weaving Segments Considering Merging/Diverging Risks: A Hybrid Model Predictive Control and Multi-Agent Reinforcement Learning Approach**|Zhihong Yao|reinforcement learning|[abs](https://arxiv.org/abs/2609.35152) / [pdf](https://arxiv.org/pdf/2609.35152)||
-|**2026-09-28**|**Two-Timescale Reinforcement Learning for Real-Time Optimization and Economic NMPC: Experimental Validation**|Sigurd Skogestad|reinforcement learning|[abs](https://arxiv.org/abs/2609.35141) / [pdf](https://arxiv.org/pdf/2609.35141)||
-|**2026-09-28**|**RefineDrive: Reliable Failure-Guided Learning for Vision-Language-Action Driving**|Xi Li|vision-language-action, VLA, reinforcement learning|[abs](https://arxiv.org/abs/2609.35078) / [pdf](https://arxiv.org/pdf/2609.35078)||
-|**2026-09-28**|**TIDE: Teacher-Student Transition via Informative Distillation and Exploration for Agentic RL**|Conghui Zhu|reinforcement learning, benchmark|[abs](https://arxiv.org/abs/2609.35058) / [pdf](https://arxiv.org/pdf/2609.35058)||
-|**2026-09-28**|**Safe Greenhouse Climate Control Using Lagrangian-Constrained PPO with Kolmogorov-Arnold Networks**|Yongliang Qiao|reinforcement learning|[abs](https://arxiv.org/abs/2609.34966) / [pdf](https://arxiv.org/pdf/2609.34966)||
-|**2026-09-28**|**Learning High-Risk High-Precision Motion Control**|Perttu Hämäläinen|reinforcement learning, benchmark|[abs](https://arxiv.org/abs/2609.34851) / [pdf](https://arxiv.org/pdf/2609.34851)||
-|**2026-09-28**|**DexWeave: Learning Dexterous Humanoid Loco-Manipulation from Human Demonstrations**|Peidong Liu|humanoid, policy learning, reinforcement learning, dexterous hand|[abs](https://arxiv.org/abs/2609.34724) / [pdf](https://arxiv.org/pdf/2609.34724)||
-|**2026-09-28**|**Quality Determines Direction, Length Shapes Magnitude: Length Control for Open-Ended Reinforcement Learning**|Xuanjing Huang|reinforcement learning, benchmark|[abs](https://arxiv.org/abs/2609.34718) / [pdf](https://arxiv.org/pdf/2609.34718)||
-|**2026-09-28**|**Sufficiency of Zeroth-Order Reward Shaping for Policy Gradient in Stabilization Control**|Sicun Gao|reinforcement learning, trajectory optimization|[abs](https://arxiv.org/abs/2609.34695) / [pdf](https://arxiv.org/pdf/2609.34695)||
-|**2026-09-28**|**Unified Trajectory Matching Policy Optimization: Diverse T2I Generation and VLA Generalization**|Xiang Bai|VLA, reinforcement learning, vision-language-action|[abs](https://arxiv.org/abs/2609.34688) / [pdf](https://arxiv.org/pdf/2609.34688)||
-|**2026-09-28**|**Nereus: Adaptive Parallelism for LLM Post-Training**|Bo Zhao|reinforcement learning|[abs](https://arxiv.org/abs/2609.34645) / [pdf](https://arxiv.org/pdf/2609.34645)||
-|**2026-09-28**|**Diffusion Subgoal Planning for Long-Horizon Offline Goal-Conditioned Reinforcement Learning**|Xuesong Wang|reinforcement learning, benchmark|[abs](https://arxiv.org/abs/2609.34575) / [pdf](https://arxiv.org/pdf/2609.34575)||
-|**2026-09-28**|**SkillRubric: Co-Evolving Actor Guidance and Evaluator Rubrics for Multimodal Agents**|Difan Zou|benchmark|[abs](https://arxiv.org/abs/2609.34557) / [pdf](https://arxiv.org/pdf/2609.34557)||
-|**2026-09-28**|**FlexLoop: Depth-Elastic Looped Policies for Adaptive Test-Time Computation in Deep RL**|Longbo Huang|reinforcement learning|[abs](https://arxiv.org/abs/2609.34488) / [pdf](https://arxiv.org/pdf/2609.34488)||
-|**2026-09-28**|**Model-Informed Safe Reinforcement Learning for Bipedal Locomotion via Step-to-Step Prediction**|Ayonga Hereid|reinforcement learning, humanoid|[abs](https://arxiv.org/abs/2609.34486) / [pdf](https://arxiv.org/pdf/2609.34486)||
-|**2026-09-28**|**Coding Agent Memory Post-training: Unlocking the Memory Potential of Pre-trained File Operations for Long-Horizon Tasks via Reinforcement Learning**|Cong Fang|reinforcement learning|[abs](https://arxiv.org/abs/2609.34422) / [pdf](https://arxiv.org/pdf/2609.34422)||
-|**2026-09-28**|**ABC-Align: Prediction-Powered Alignment with Adaptive Bias Control**|Lillian J. Ratliff|reinforcement learning|[abs](https://arxiv.org/abs/2609.34374) / [pdf](https://arxiv.org/pdf/2609.34374)||
-|**2026-09-28**|**Learning to Steer, Steering to See: Unveiling the Geometry of RLVR in Large Language Models via Trainable Vectors**|Junfeng Fang|reinforcement learning|[abs](https://arxiv.org/abs/2609.34344) / [pdf](https://arxiv.org/pdf/2609.34344)||
-|**2026-09-28**|**AdaGuard: An Adaptive Guard Model with User-defined Policies**|Yanming Guo|dataset, reinforcement learning|[abs](https://arxiv.org/abs/2609.34241) / [pdf](https://arxiv.org/pdf/2609.34241)||
-|**2026-09-28**|**PhysFieldBench: Can Multimodal Models Understand Physical Fields?**|Mingsheng Long|benchmark, reinforcement learning|[abs](https://arxiv.org/abs/2609.34072) / [pdf](https://arxiv.org/pdf/2609.34072)||
 
 ## Imitation Learning
 
@@ -4764,14 +4684,6 @@ Corresponding author is approximated as the last author from arXiv metadata unle
 |**2026-09-29**|**Zero-Shot Reactive Obstacle Avoidance for Generative Robot Policies**|Lydia E. Kavraki|vision-language-action|[abs](https://arxiv.org/abs/2609.35231) / [pdf](https://arxiv.org/pdf/2609.35231)||
 |**2026-09-29**|**Beyond State-as-Action: Exploiting Command-State Discrepancy for Robot Imitation Learning**|Huaping Liu|imitation learning|[abs](https://arxiv.org/abs/2609.33145) / [pdf](https://arxiv.org/pdf/2609.33145)||
 |**2026-09-29**|**Residual Denoising Enables Sample-Efficient Multi-Agent Coordination on Demand**|Negar Mehr||[abs](https://arxiv.org/abs/2609.32129) / [pdf](https://arxiv.org/pdf/2609.32129)||
-|**2026-09-28**|**SynIL: Leveraging Synergy for Offline Imitation Learning from Imperfect Demonstration Datasets**|Mitsuhiro Hayashibe|dataset, imitation learning, offline reinforcement learning, reinforcement learning, benchmark, behavior cloning|[abs](https://arxiv.org/abs/2609.38225) / [pdf](https://arxiv.org/pdf/2609.38225)||
-|**2026-09-28**|**Action Chunking Proximal Policy Optimization with Feedback Correction**|Jonghyun Choi|reinforcement learning, dexterous hand|[abs](https://arxiv.org/abs/2609.36250) / [pdf](https://arxiv.org/pdf/2609.36250)||
-|**2026-09-28**|**ChronoSRL: Temporal Geometry for Self-Supervised Reinforcement Learning**|Jan Peters|reinforcement learning, benchmark, sim-to-real|[abs](https://arxiv.org/abs/2609.36238) / [pdf](https://arxiv.org/pdf/2609.36238)||
-|**2026-09-28**|**Rethinking Causal Action Tokenization with Conditional Annealing in Flow Matching**|Mengdi Xu|VLA, vision-language-action, benchmark|[abs](https://arxiv.org/abs/2609.35469) / [pdf](https://arxiv.org/pdf/2609.35469)||
-|**2026-09-28**|**Do Not Cut When Uncertain: Rejectable and Calibrated Decision Heads for VLA Policies in Robotic Harvesting**|Heng Zhang|VLA, vision-language-action, behavior cloning|[abs](https://arxiv.org/abs/2609.35039) / [pdf](https://arxiv.org/pdf/2609.35039)||
-|**2026-09-28**|**HOI-Retarget: Contact-Centric Retargeting for Human-Object Interaction**|Marco Hutter|humanoid, learning from demonstration, trajectory optimization, dataset|[abs](https://arxiv.org/abs/2609.34674) / [pdf](https://arxiv.org/pdf/2609.34674)||
-|**2026-09-28**|**TraceFlow: Guiding Frozen Flow-Matching Robot Policies with Success and Failure Traces**|Yanchao Yang|vision-language-action, VLA|[abs](https://arxiv.org/abs/2609.20646) / [pdf](https://arxiv.org/pdf/2609.20646)||
-|**2026-09-28**|**GIFT: Glove-Inferred Force Transfer: Force-Aware Human-to-Robot Skill Transfer from a Wearable Sensing Glove to a Robot Hand Without Tactile Sensors**|Tzah Sarusi||[abs](https://arxiv.org/abs/2609.14173) / [pdf](https://arxiv.org/pdf/2609.14173)||
 
 ## Tactile / Visuo-Tactile
 
@@ -5105,17 +5017,13 @@ Corresponding author is approximated as the last author from arXiv metadata unle
 |**2026-09-29**|**TaRL: Learning General and Physical Rewards from Tactile Demonstrations**|Tsung-Wei Ke|contact-rich manipulation, reinforcement learning, policy learning|[abs](https://arxiv.org/abs/2609.36785) / [pdf](https://arxiv.org/pdf/2609.36785)||
 |**2026-09-29**|**A robust single-sensing-element tactile sensor for concurrent pressure and tackiness detection with real-time signal decoupling capability**|Jin Ge|humanoid|[abs](https://arxiv.org/abs/2609.36558) / [pdf](https://arxiv.org/pdf/2609.36558)||
 |**2026-09-29**|**Unified Visual-Tactile-Action Modeling from Human Demonstrations for Dexterous Manipulation**|Siyuan Huang|dexterous manipulation, teleoperation, dataset|[abs](https://arxiv.org/abs/2609.34182) / [pdf](https://arxiv.org/pdf/2609.34182)||
-|**2026-09-28**|**"I didn't know how to read a map, but now I can": TouchingSpace, an Audio-Haptic Map for Blind and Low-Vision Readers**|Leilani H. Gilpin|haptic feedback|[abs](https://arxiv.org/abs/2609.36404) / [pdf](https://arxiv.org/pdf/2609.36404)||
-|**2026-09-28**|**Shaping Persistent Representations from Independent Interactions**|Yongxi Li|world model|[abs](https://arxiv.org/abs/2609.34604) / [pdf](https://arxiv.org/pdf/2609.34604)||
-|**2026-09-28**|**Dexterous Tactile World Model**|Daniel Rakita|world model|[abs](https://arxiv.org/abs/2609.34286) / [pdf](https://arxiv.org/pdf/2609.34286)||
-|**2026-09-28**|**GIFT: Glove-Inferred Force Transfer: Force-Aware Human-to-Robot Skill Transfer from a Wearable Sensing Glove to a Robot Hand Without Tactile Sensors**|Tzah Sarusi||[abs](https://arxiv.org/abs/2609.14173) / [pdf](https://arxiv.org/pdf/2609.14173)||
 
 ## Embodied Foundation Models
 
 |Date|Title|Corresponding|Keywords|Paper|Code|
 |---|---|---|---|---|---|
 |**2026-12-24**|**Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions**|Hao Fei|foundation model, embodied agent|[abs](https://arxiv.org/abs/2612.41457) / [pdf](https://arxiv.org/pdf/2612.41457)||
-|**2026-12-24**|**WorldShop: Training-Free Scene Editing for Interactive World Models**|Pinar Yanardag|world model|[abs](https://arxiv.org/abs/2612.41455) / [pdf](https://arxiv.org/pdf/2612.41455)||
+|**2026-12-24**|**WorldShop: Training-Free Scene Editing for Interactive World Models**|Pinar Yanardag|world model|[abs](https://arxiv.org/abs/2612.41455) / [pdf](https://arxiv.org/pdf/2612.41455)|[repo](https://github.com/LyLyTM/worldshop-lab)|
 |**2026-12-24**|**WAM Beats VLA on Most Tasks in a Controlled Comparison**|Weihao Yu|VLA, benchmark, vision-language-action|[abs](https://arxiv.org/abs/2612.41454) / [pdf](https://arxiv.org/pdf/2612.41454)|[repo](https://github.com/iPPLab/WAM-vs-VLA)|
 |**2026-12-24**|**Motion World Models for Robot Control**|Michael S. Ryoo|world model, benchmark|[abs](https://arxiv.org/abs/2612.41448) / [pdf](https://arxiv.org/pdf/2612.41448)||
 |**2026-12-24**|**Strongly Language-Centric Causal World Models**|Gordon Wetzstein|world model|[abs](https://arxiv.org/abs/2612.41447) / [pdf](https://arxiv.org/pdf/2612.41447)||
@@ -8116,77 +8024,3 @@ Corresponding author is approximated as the last author from arXiv metadata unle
 |**2026-09-29**|**F4R: Failure-Driven Recognition, Reconstruction, Refinement, and Redeployment for Continual Robot Self-Improvement**|Jianfei Yang|vision-language-action, sim-to-real, reinforcement learning|[abs](https://arxiv.org/abs/2609.35575) / [pdf](https://arxiv.org/pdf/2609.35575)||
 |**2026-09-29**|**Zero-Shot Reactive Obstacle Avoidance for Generative Robot Policies**|Lydia E. Kavraki|vision-language-action|[abs](https://arxiv.org/abs/2609.35231) / [pdf](https://arxiv.org/pdf/2609.35231)||
 |**2026-09-29**|**FlexiWorld: Learning and Planning via Flexible Action Chunks Across Multiple Time Scales**|Yunze Liu|world model, benchmark|[abs](https://arxiv.org/abs/2609.35138) / [pdf](https://arxiv.org/pdf/2609.35138)||
-|**2026-09-28**|**StructRL: Online Structured Reinforcement Learning for Long-Horizon Vision-Language-Action Tasks**|Jun Huan|reinforcement learning, vision-language-action, VLA|[abs](https://arxiv.org/abs/2609.36352) / [pdf](https://arxiv.org/pdf/2609.36352)||
-|**2026-09-28**|**DeepRewind: Predicting and Repairing Premature Commitments in Deep Research Agents**|Giuseppe Carenini|world model|[abs](https://arxiv.org/abs/2609.36344) / [pdf](https://arxiv.org/pdf/2609.36344)||
-|**2026-09-28**|**ATLAS: Aligned Transport of Latent Structure for Reliable World Model Planning**|Lu Cheng|world model|[abs](https://arxiv.org/abs/2609.36333) / [pdf](https://arxiv.org/pdf/2609.36333)||
-|**2026-09-28**|**Towards an AI Software Factory for Data Systems**|Yiwen Zhu|world model|[abs](https://arxiv.org/abs/2609.36323) / [pdf](https://arxiv.org/pdf/2609.36323)||
-|**2026-09-28**|**Bilinear World Models: Learning Representations with Structured Dynamics for Efficient Control**|Alejandro Ribeiro|world model|[abs](https://arxiv.org/abs/2609.36305) / [pdf](https://arxiv.org/pdf/2609.36305)||
-|**2026-09-28**|**One-Step Next-Latent Prediction Is Not a World Model**|Yuzhou Hong|world model|[abs](https://arxiv.org/abs/2609.36227) / [pdf](https://arxiv.org/pdf/2609.36227)||
-|**2026-09-28**|**The Layer Mystery of VLA: An Information-Theoretical Analysis of VLA Latent Interface**|Yisong Yue|VLA, benchmark, vision-language-action|[abs](https://arxiv.org/abs/2609.36118) / [pdf](https://arxiv.org/pdf/2609.36118)||
-|**2026-09-28**|**In-Context Learning for Robots: Methods and Applications**|Yinchuan Li||[abs](https://arxiv.org/abs/2609.36012) / [pdf](https://arxiv.org/pdf/2609.36012)||
-|**2026-09-28**|**An Off-Nuclear Tidal Disruption Event Discovered At Late Times: The Case Of TDE 2023mfm**|Jesper Sollerman|VLA|[abs](https://arxiv.org/abs/2609.35998) / [pdf](https://arxiv.org/pdf/2609.35998)||
-|**2026-09-28**|**HEIR: Learning Human-Entity Interactions with Functional Roles**|Kunyu Peng|embodied agent, benchmark, dataset|[abs](https://arxiv.org/abs/2609.35955) / [pdf](https://arxiv.org/pdf/2609.35955)||
-|**2026-09-28**|**Embodied Semantic Communication for Collective Autonomous Agents: A Tutorial on Representation, Wireless Delivery, and Closed-Loop Coordination**|Zhu Han|world model|[abs](https://arxiv.org/abs/2609.35936) / [pdf](https://arxiv.org/pdf/2609.35936)||
-|**2026-09-28**|**DexRoam: Learning Mobile Bimanual Dexterous Manipulation from Egocentric Whole-Body Human Demonstrations**|Sirui Han|dexterous manipulation, VLA, policy learning, mobile manipulation|[abs](https://arxiv.org/abs/2609.35761) / [pdf](https://arxiv.org/pdf/2609.35761)|[repo](https://github.com/zhourui9813/DexRoam)|
-|**2026-09-28**|**Humanoid Loco-Manipulation With Discrete VLA Model**|Qiang Liu|humanoid, VLA, vision-language-action, teleoperation, benchmark|[abs](https://arxiv.org/abs/2609.35709) / [pdf](https://arxiv.org/pdf/2609.35709)||
-|**2026-09-28**|**DynaTokens: Teaching Dynamics to Camera-Controlled Video Models at Test Time**|Gkioxari Georgia|world model|[abs](https://arxiv.org/abs/2609.35704) / [pdf](https://arxiv.org/pdf/2609.35704)||
-|**2026-09-28**|**MM-ABC: Towards Generalist Mobile Manipulation via Seeing, Coordinating and Imagining**|Tianxing Chen|mobile manipulation, world model, foundation model, dataset|[abs](https://arxiv.org/abs/2609.35652) / [pdf](https://arxiv.org/pdf/2609.35652)||
-|**2026-09-28**|**Control-Geometry Straightening for Sampling-Based Latent Planning**|Ning Ning|world model|[abs](https://arxiv.org/abs/2609.35603) / [pdf](https://arxiv.org/pdf/2609.35603)||
-|**2026-09-28**|**WorldPlay2: Extending Real-Time Interactive World Models in Control and Horizon**|Chunchao Guo|world model|[abs](https://arxiv.org/abs/2609.35560) / [pdf](https://arxiv.org/pdf/2609.35560)||
-|**2026-09-28**|**Graph World Models for Constrained Epidemic Policy Planning**|Naren Ramakrishnan|world model|[abs](https://arxiv.org/abs/2609.35545) / [pdf](https://arxiv.org/pdf/2609.35545)||
-|**2026-09-28**|**Rethinking Causal Action Tokenization with Conditional Annealing in Flow Matching**|Mengdi Xu|VLA, vision-language-action, benchmark|[abs](https://arxiv.org/abs/2609.35469) / [pdf](https://arxiv.org/pdf/2609.35469)||
-|**2026-09-28**|**A.D.A.M.O. (Agent for language-Driven Actions with Multimodal Observations): A Visual-Symbolic Framework for Virtual Humans**|Andrea Bottino|world model|[abs](https://arxiv.org/abs/2609.35463) / [pdf](https://arxiv.org/pdf/2609.35463)||
-|**2026-09-28**|**Self-Evolving Coding Agents: From Digital Programs to Physical-World Intelligence**|Xiao He|VLA, vision-language-action|[abs](https://arxiv.org/abs/2609.35432) / [pdf](https://arxiv.org/pdf/2609.35432)||
-|**2026-09-28**|**LLMs are General Asynchronous Agents**|Vadim Pastushenko|embodied agent, VLA|[abs](https://arxiv.org/abs/2609.35427) / [pdf](https://arxiv.org/pdf/2609.35427)||
-|**2026-09-28**|**From Pixel to Poses: Object-centric Tool Manipulation Learning from Human Demonstrations**|Hongyang Li|world model, foundation model|[abs](https://arxiv.org/abs/2609.35375) / [pdf](https://arxiv.org/pdf/2609.35375)||
-|**2026-09-28**|**RoGSW4RLD: Feed-Forward 4D Gaussian Lifting for Robot World Model Rollouts**|Daekyum Kim|world model|[abs](https://arxiv.org/abs/2609.35311) / [pdf](https://arxiv.org/pdf/2609.35311)||
-|**2026-09-28**|**Spatial Grafting: Grounding 3D Features for Flow-Matching Robot Policies**|Yingxue Zhang|VLA, benchmark, mobile manipulation, robot manipulation, vision-language-action|[abs](https://arxiv.org/abs/2609.35249) / [pdf](https://arxiv.org/pdf/2609.35249)||
-|**2026-09-28**|**RefineDrive: Reliable Failure-Guided Learning for Vision-Language-Action Driving**|Xi Li|vision-language-action, VLA, reinforcement learning|[abs](https://arxiv.org/abs/2609.35078) / [pdf](https://arxiv.org/pdf/2609.35078)||
-|**2026-09-28**|**OPIS: An Input-Grounded Benchmark for Multi-Object Memory in Video World Models**|Wei Yang|world model, benchmark, dataset|[abs](https://arxiv.org/abs/2609.35052) / [pdf](https://arxiv.org/pdf/2609.35052)||
-|**2026-09-28**|**EMPIRIC: Experiment-Driven Learning of Residual World Models for Robot Planning**|Kevin Ellis|world model|[abs](https://arxiv.org/abs/2609.35047) / [pdf](https://arxiv.org/pdf/2609.35047)||
-|**2026-09-28**|**Do Not Cut When Uncertain: Rejectable and Calibrated Decision Heads for VLA Policies in Robotic Harvesting**|Heng Zhang|VLA, vision-language-action, behavior cloning|[abs](https://arxiv.org/abs/2609.35039) / [pdf](https://arxiv.org/pdf/2609.35039)||
-|**2026-09-28**|**JRDB-AVR: An Active Visual Reasoning Benchmark for Embodied Agents in Real-World Environments**|Hamid Rezatofighi|benchmark, embodied agent, world model|[abs](https://arxiv.org/abs/2609.35032) / [pdf](https://arxiv.org/pdf/2609.35032)||
-|**2026-09-28**|**Proxy2World: Learning to Generate Worlds From Lightweight Proxies without Seeing Them**|Jingwei Huang|world model|[abs](https://arxiv.org/abs/2609.35023) / [pdf](https://arxiv.org/pdf/2609.35023)||
-|**2026-09-28**|**Learning to Act under Visual Interruptions with Vision-Language-Action Models**|Chang Xu|VLA, benchmark, vision-language-action, world model|[abs](https://arxiv.org/abs/2609.35003) / [pdf](https://arxiv.org/pdf/2609.35003)||
-|**2026-09-28**|**ActionUNet: Improving Robustness of VLA Models with Efficient Multi-scale Fine-tuning**|Fang Wan|VLA, vision-language-action, benchmark|[abs](https://arxiv.org/abs/2609.34982) / [pdf](https://arxiv.org/pdf/2609.34982)||
-|**2026-09-28**|**NavJev: Efficient Vision-Language Navigation via Action-Centric Visual Compression and Discriminative Action-Semantic Memory**|Qijun Chen|embodied agent|[abs](https://arxiv.org/abs/2609.34969) / [pdf](https://arxiv.org/pdf/2609.34969)||
-|**2026-09-28**|**RoboFL: Federated Expert Assembly for World Action Models**|Shanghang Zhang|VLA, vision-language-action, foundation model|[abs](https://arxiv.org/abs/2609.34968) / [pdf](https://arxiv.org/pdf/2609.34968)||
-|**2026-09-28**|**Adjoint Guidance Flow: Amortized Critic Guidance for VLA Policies**|Jong Chul Ye|VLA, vision-language-action, behavior cloning|[abs](https://arxiv.org/abs/2609.34944) / [pdf](https://arxiv.org/pdf/2609.34944)||
-|**2026-09-28**|**Don't Throw Away the Tail: Action Upcycling for Policy Acceleration**|Jong Chul Ye|vision-language-action, VLA|[abs](https://arxiv.org/abs/2609.34911) / [pdf](https://arxiv.org/pdf/2609.34911)||
-|**2026-09-28**|**WM-VLM: Probing Internal World Models for Interleaved Visual-Textual Reasoning**|Eric P. Xing|world model|[abs](https://arxiv.org/abs/2609.34826) / [pdf](https://arxiv.org/pdf/2609.34826)||
-|**2026-09-28**|**Where Do Embodied Decisions Come From? Rethinking Latent and Explicit Reasoning**|Kun Zhan|VLA, embodied agent, vision-language-action|[abs](https://arxiv.org/abs/2609.34794) / [pdf](https://arxiv.org/pdf/2609.34794)||
-|**2026-09-28**|**D$^2$-VLA: Dual-Memory Dual-Frequency Vision-Language-Action Model For Long Dynamic Manipulation**|Xiaojuan Qi|VLA, vision-language-action, benchmark|[abs](https://arxiv.org/abs/2609.34792) / [pdf](https://arxiv.org/pdf/2609.34792)||
-|**2026-09-28**|**CoDrive: Cross-Vehicle World-Consistent Video Generation with Precise Trajectory Control for Cooperative Driving**|Chunchao Guo|world model, benchmark|[abs](https://arxiv.org/abs/2609.34749) / [pdf](https://arxiv.org/pdf/2609.34749)||
-|**2026-09-28**|**SOR-Nav: Search or Relocate? Context-Gated Exploration and Cross-Region Relocation for Object Navigation**|Chen Lv|embodied agent, benchmark|[abs](https://arxiv.org/abs/2609.34707) / [pdf](https://arxiv.org/pdf/2609.34707)||
-|**2026-09-28**|**Unified Trajectory Matching Policy Optimization: Diverse T2I Generation and VLA Generalization**|Xiang Bai|VLA, reinforcement learning, vision-language-action|[abs](https://arxiv.org/abs/2609.34688) / [pdf](https://arxiv.org/pdf/2609.34688)||
-|**2026-09-28**|**VCN-Bench: A Video-Contextualized Navigation Benchmark for Spatial Reasoning over Prior Visual Experience**|Jiangmiao Pang|benchmark, embodied agent|[abs](https://arxiv.org/abs/2609.34687) / [pdf](https://arxiv.org/pdf/2609.34687)||
-|**2026-09-28**|**Natural State-Prediction Accuracy can Hide Weak Controlled Responsiveness in VLA Readouts**|Seungmin Rho|VLA, vision-language-action|[abs](https://arxiv.org/abs/2609.34684) / [pdf](https://arxiv.org/pdf/2609.34684)||
-|**2026-09-28**|**Learning What to Recall: Adaptive Multi-Cue Episodic Memory for World Models**|Yuki Mitsufuji|world model|[abs](https://arxiv.org/abs/2609.34677) / [pdf](https://arxiv.org/pdf/2609.34677)||
-|**2026-09-28**|**WorldAttention: An Efficient Attention Architecture for Interactive Video World Models**|Bohan Zhuang|world model|[abs](https://arxiv.org/abs/2609.34606) / [pdf](https://arxiv.org/pdf/2609.34606)||
-|**2026-09-28**|**Shaping Persistent Representations from Independent Interactions**|Yongxi Li|world model|[abs](https://arxiv.org/abs/2609.34604) / [pdf](https://arxiv.org/pdf/2609.34604)||
-|**2026-09-28**|**The Low-Rank Structure of VLA Reinforcement Learning**|Yohan Jo|VLA, reinforcement learning, vision-language-action|[abs](https://arxiv.org/abs/2609.34599) / [pdf](https://arxiv.org/pdf/2609.34599)||
-|**2026-09-28**|**Brain-Conditioned Action Policies for Neural Motor Decoding**|Wei-Hsin Liao|VLA, dataset, vision-language-action|[abs](https://arxiv.org/abs/2609.34561) / [pdf](https://arxiv.org/pdf/2609.34561)||
-|**2026-09-28**|**Where Memory Belongs: Ledger, an Object Ledger for Memory-Augmented VLAs**|Heng Yang|VLA, vision-language-action, benchmark|[abs](https://arxiv.org/abs/2609.34554) / [pdf](https://arxiv.org/pdf/2609.34554)||
-|**2026-09-28**|**Gaze Prompts: Temporally Dense Human Attention for Vision-Language-Action Fine-Tuning**|Yilin Mo|vision-language-action, VLA, teleoperation, bimanual manipulation, dataset|[abs](https://arxiv.org/abs/2609.34550) / [pdf](https://arxiv.org/pdf/2609.34550)||
-|**2026-09-28**|**Precise Editing and Flexible Referencing for Interactable Worlds**|Guosheng Lin|world model|[abs](https://arxiv.org/abs/2609.34470) / [pdf](https://arxiv.org/pdf/2609.34470)||
-|**2026-09-28**|**Alignment-Guided Flow Transformer for Efficient Vision-Language-Action Policy Learning**|Dacheng Tao|VLA, vision-language-action, policy learning, benchmark|[abs](https://arxiv.org/abs/2609.34467) / [pdf](https://arxiv.org/pdf/2609.34467)||
-|**2026-09-28**|**From World Models to World Action Models: Rethinking Next-State Prediction**|Jinqiao Wang|world model|[abs](https://arxiv.org/abs/2609.34414) / [pdf](https://arxiv.org/pdf/2609.34414)||
-|**2026-09-28**|**CAR-VLA: Complexity-Aware and Risk-Adaptive Reasoning for Autonomous Driving**|Xiangyang Xue|VLA, vision-language-action, reinforcement learning|[abs](https://arxiv.org/abs/2609.34387) / [pdf](https://arxiv.org/pdf/2609.34387)||
-|**2026-09-28**|**RoboIRGBench: Benchmarking Implicit Referential Grounding in Vision-Language-Action Models**|Bin Zhu|benchmark, VLA, vision-language-action|[abs](https://arxiv.org/abs/2609.34384) / [pdf](https://arxiv.org/pdf/2609.34384)||
-|**2026-09-28**|**LRC-JEPA: Disentangling Dynamics and Residual Context for Efficient World Models**|Yuhuan Zhao|world model|[abs](https://arxiv.org/abs/2609.34375) / [pdf](https://arxiv.org/pdf/2609.34375)||
-|**2026-09-28**|**SAIL: Spatial Audio Intelligence with Large Language Models via Disentangled Acoustic-Spatial Encoding and Dual-Stream Q-Former**|Wenwu Wang|embodied agent|[abs](https://arxiv.org/abs/2609.34347) / [pdf](https://arxiv.org/pdf/2609.34347)||
-|**2026-09-28**|**Text-Vision Synergistic Token Caching: A Training-Free Framework for Efficient Vision-Language-Action Inference**|Hong Zhang|VLA, vision-language-action, benchmark|[abs](https://arxiv.org/abs/2609.34319) / [pdf](https://arxiv.org/pdf/2609.34319)||
-|**2026-09-28**|**When World Models Lie: Adaptive Safety Analysis Under Wrong Imaginations**|Somil Bansal|world model|[abs](https://arxiv.org/abs/2609.34300) / [pdf](https://arxiv.org/pdf/2609.34300)||
-|**2026-09-28**|**Dexterous Tactile World Model**|Daniel Rakita|world model|[abs](https://arxiv.org/abs/2609.34286) / [pdf](https://arxiv.org/pdf/2609.34286)||
-|**2026-09-28**|**RoboICL: Embodied In-Context Learning with GPT-6 Astra**|Yehui Tang|VLA|[abs](https://arxiv.org/abs/2609.34261) / [pdf](https://arxiv.org/pdf/2609.34261)||
-|**2026-09-28**|**UMR: Universal Manipulation Representation**|Jingrun Chen|VLA, benchmark|[abs](https://arxiv.org/abs/2609.34256) / [pdf](https://arxiv.org/pdf/2609.34256)||
-|**2026-09-28**|**WorldWeave: Growing Persistent Geometric Worlds for Video Generation**|Dehai Zhao|world model|[abs](https://arxiv.org/abs/2609.34221) / [pdf](https://arxiv.org/pdf/2609.34221)||
-|**2026-09-28**|**WorldGuide: Learning Success-Failure Boundaries in Latent World Models for Vision-Language-Action Policies**|Huchuan Lu|world model, vision-language-action, VLA|[abs](https://arxiv.org/abs/2609.34206) / [pdf](https://arxiv.org/pdf/2609.34206)||
-|**2026-09-28**|**FailPatch: Failure Residual Patching for Vision-Language-Action Models**|Hongbin Sun|vision-language-action, VLA|[abs](https://arxiv.org/abs/2609.34175) / [pdf](https://arxiv.org/pdf/2609.34175)||
-|**2026-09-28**|**RAVEL: Asynchronous Rolling Inference for Flow-Based Vision-Language-Action Models**|Linchao Zhu|VLA, vision-language-action, robot manipulation|[abs](https://arxiv.org/abs/2609.34170) / [pdf](https://arxiv.org/pdf/2609.34170)||
-|**2026-09-28**|**WorldGraph: Graph-Native World Modeling**|Xike Xie|world model, benchmark, dataset|[abs](https://arxiv.org/abs/2609.34159) / [pdf](https://arxiv.org/pdf/2609.34159)||
-|**2026-09-28**|**CAST: Reconstruction-Coupled Acceleration of Interactive World Models**|Yulun Zhang|world model|[abs](https://arxiv.org/abs/2609.34144) / [pdf](https://arxiv.org/pdf/2609.34144)||
-|**2026-09-28**|**AD-E2E-JEPA: A Joint-Embedding Predictive Architecture For End-to-End Autonomous Driving**|Anna Choromanska|world model, policy learning, benchmark, imitation learning|[abs](https://arxiv.org/abs/2609.34085) / [pdf](https://arxiv.org/pdf/2609.34085)||
-|**2026-09-28**|**Quantile Head for Vision-Language-Action Models**|Jungong Han|vision-language-action, VLA|[abs](https://arxiv.org/abs/2609.34061) / [pdf](https://arxiv.org/pdf/2609.34061)||
-|**2026-09-28**|**Do World Models Learn Global Understanding?**|Matt Thomson|world model|[abs](https://arxiv.org/abs/2609.34058) / [pdf](https://arxiv.org/pdf/2609.34058)||
-|**2026-09-28**|**TraceFlow: Guiding Frozen Flow-Matching Robot Policies with Success and Failure Traces**|Yanchao Yang|vision-language-action, VLA|[abs](https://arxiv.org/abs/2609.20646) / [pdf](https://arxiv.org/pdf/2609.20646)||
